@@ -1,0 +1,23 @@
+[package]
+name = "openriglogic"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Rust bindings for Epic Games' OpenRigLogic and DNA libraries"
+readme = "../README.md"
+
+[features]
+default = []
+sse = ["openriglogic-sys/sse"]
+avx = ["openriglogic-sys/avx"]
+avx2 = ["openriglogic-sys/avx2"]
+avx512f = ["openriglogic-sys/avx512f"]
+fma = ["openriglogic-sys/fma"]
+neon = ["openriglogic-sys/neon"]
+half-floats = ["openriglogic-sys/half-floats"]
+
+[dependencies]
+openriglogic-sys = { version = "0.1.0", path = "../openriglogic-sys" }

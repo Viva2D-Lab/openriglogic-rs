@@ -1,0 +1,36 @@
+[package]
+name = "openriglogic-sys"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "Raw FFI bindings to Epic Games' OpenRigLogic and DNA libraries"
+links = "riglogic4"
+build = "build.rs"
+include = [
+    "build.rs",
+    "Cargo.toml",
+    "src/**",
+    "csrc/**",
+    "vendor/OpenRigLogic/CMakeLists.txt",
+    "vendor/OpenRigLogic/LICENSE",
+    "vendor/OpenRigLogic/cmake/**",
+    "vendor/OpenRigLogic/include/**",
+    "vendor/OpenRigLogic/src/**",
+]
+
+[features]
+default = []
+sse = []
+avx = []
+avx2 = []
+avx512f = []
+fma = []
+neon = []
+half-floats = []
+
+[build-dependencies]
+cc = "1.2"
+cmake = "0.1"

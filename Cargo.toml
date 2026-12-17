@@ -1,0 +1,14 @@
+[workspace]
+members = [
+    "openriglogic-sys",
+    "openriglogic",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/Viva2D-Lab/openriglogic-rs"
+keywords = ["metahuman", "riglogic", "dna", "facial-rig", "animation"]
+categories = ["graphics", "game-development", "api-bindings"]
